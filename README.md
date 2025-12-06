@@ -43,7 +43,7 @@ graph TD
 
 ---
 
-## ☁️ GCP Services
+## GCP Services
 
 This project uses **4 Google Cloud Platform services**:
 
